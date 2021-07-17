@@ -1,0 +1,1 @@
+Need help? Join the support server [here](https://dsc.gg/ifbr-support).
