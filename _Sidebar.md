@@ -1,7 +1,7 @@
 ## [](#iFBR)iFBR
 
 *   [Home](Home)
-*   [FAQ - Coming Soon](Home)
+*   [FAQ - **WIP**](FAQ)
 *   [Slash Commands](Slash-Commands)
 
 * * *
