@@ -12,5 +12,5 @@ This isn't your fault, this is only because the invite you used didn't include t
 **(2) The less likely reason - Users do not have permission to utilise slash commands.**
 Check your settings for @everyone in your server and make sure they have the permission "Use Slash Commands".
 
-**(3) Get extra help.**
+**(3) Not working? - Join the support server.**
 If the previous two reasons are not working feel free to join the support server [here](https://dsc.gg/ifbr-support) and ask someone for help. If you would like official support then you can always send an email to support@ifbrbot.xyz if you want.
