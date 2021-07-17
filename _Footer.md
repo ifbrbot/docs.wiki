@@ -1,1 +1,1 @@
-Need help? Join the support server [here](https://dsc.gg/ifbr-support).
+Anyone is welcome to add or edit content on the iFBR wiki, all we ask is that you keep content accurate, helpful, and relevant.
